@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:30px}body{--bg:#f6f3ec;--ink:#283328;--muted:#60695f;--line:#d4d6cb;--accent:#dce8c3;margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 'DM Sans',Arial,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid #df8550;outline-offset:5px}.skip{position:fixed;top:-100px;background:var(--ink);color:var(--bg);padding:12px;z-index:5}.skip:focus{top:10px}.site{max-width:1200px;margin:auto;padding:0 6%}header{display:flex;justify-content:space-between;align-items:center;padding:27px 0;border-bottom:1px solid var(--line)}.wordmark{font-weight:700;font-size:21px;letter-spacing:-.7px}nav{display:flex;gap:27px;font-size:12px}nav span{display:none}a:hover{text-underline-offset:5px}nav a:hover,.contact-details a:hover{text-decoration:underline}.hero{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:60px;padding:65px 0}.eyebrow{font-size:10px;font-weight:500;letter-spacing:1.6px;margin:0 0 20px}.status-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#748957;margin-right:7px}h1{font-size:clamp(54px,6.7vw,86px);line-height:1.04;letter-spacing:-4px;font-weight:500;margin:0 0 23px}em{font-family:Georgia,serif;font-weight:400}.intro{max-width:350px;color:var(--muted);font-size:15px;line-height:1.8}.primary{display:inline-flex;align-items:center;gap:30px;font-size:12px;padding:11px 17px;background:var(--ink);color:var(--bg);margin-top:13px}.hero-art{height:280px;position:relative;background:var(--accent);border-radius:50% 50% 4px 4px;overflow:hidden;color:#42613b}.art-glyph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:italic 165px Georgia,serif;letter-spacing:-40px;padding-right:30px}.art-glyph span{color:#809369}.art-top,.art-bottom,.orbit,.hero-foot,.code-art,.visual-label,.visual-bottom,.court{display:none}.work{padding:40px 0 55px;border-top:1px solid var(--line)}.section-heading{display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;margin-bottom:26px;gap:0 20px}.section-heading .eyebrow{width:100%;margin-bottom:3px}h2{font-size:34px;line-height:1.2;font-weight:500;letter-spacing:-1px;margin:10px 0}.section-heading>p:last-child{color:var(--muted);font-size:13px;margin:10px 0}.projects{display:grid;grid-template-columns:1fr 1fr;gap:28px}.project{min-width:0}.project-visual{height:230px;position:relative;overflow:hidden;border-radius:4px}.tournament .project-visual{background:#314b3b;color:#f1f5df}.tipoff-title{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:30px;font:600 49px/.95 'Space Grotesk',Arial,sans-serif;letter-spacing:-2px}.tipoff-title br{display:none}.tipoff-title em{font:inherit;color:#cfe3a8}.holiday img{height:100%;width:100%;object-fit:cover}.holiday-overlay{position:absolute;inset:0;background:#15271d80}.holiday-title{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:30px;color:#fff4d7;font:34px/1.1 Georgia,serif}.holiday-title br{display:none}.project-caption{display:flex;justify-content:space-between;padding-top:16px;gap:15px}.project-number{font-size:9px;color:var(--muted);letter-spacing:.6px}h3{font-size:20px;font-weight:500;letter-spacing:-.5px;margin:5px 0}.project-caption p{font-size:13px;color:var(--muted);line-height:1.7;margin:7px 0;max-width:350px}.project-arrow{font-size:23px}.project:hover h3{text-decoration:underline;text-underline-offset:5px}.about{display:grid;grid-template-columns:1fr 2fr;gap:35px;border-top:1px solid var(--line);padding:40px 0}.about>.eyebrow{margin-top:18px}.about>div>p{max-width:560px;color:var(--muted);font-size:14px}.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.skills span{border:1px solid var(--line);padding:4px 11px;font-size:11px;border-radius:3px}.contact{border-top:1px solid var(--line);padding:35px 0 40px}.contact>.eyebrow{margin-bottom:10px}.contact>a{display:flex;justify-content:space-between;font-size:40px;letter-spacing:-1.5px;line-height:1.4;margin-bottom:22px}.contact>a>span{font-size:30px}.contact-details{display:flex;justify-content:space-between;gap:15px;font-size:12px}footer{border-top:1px solid var(--line);display:flex;justify-content:space-between;padding:20px 0;font-size:10px;color:var(--muted)}footer>span:nth-child(2){display:none}
+/* After hours: compact, dark, with text-first project rows. */
+body[data-design=terminal]{--bg:#131917;--ink:#e8eee9;--muted:#a1ada5;--line:#36443b;--accent:#24392b;font-family:'Space Grotesk',Arial,sans-serif}[data-design=terminal] .wordmark:before{content:'~/';color:var(--highlight)}[data-design=terminal] em{font-family:inherit;font-style:normal;color:var(--highlight)}[data-design=terminal] .hero-art{border-radius:4px;height:220px;border:1px solid var(--line);background:none}[data-design=terminal] .art-glyph{display:none}[data-design=terminal] .code-art{display:block;position:absolute;inset:30px;color:var(--highlight);font:17px/1.8 monospace}[data-design=terminal] .primary{background:var(--highlight);color:#172318}[data-design=terminal] .projects{display:block}[data-design=terminal] .project{display:grid;grid-template-columns:130px 1fr;gap:26px;padding:22px 0;border-bottom:1px solid var(--line)}[data-design=terminal] .project-visual{height:120px}[data-design=terminal] .tipoff-title{font-size:26px;padding:12px}[data-design=terminal] .holiday-title{font-size:20px;padding:12px}[data-design=terminal] .project-caption{padding:0;align-items:center}
+@media(max-width:700px){.site{padding:0 6%}header{padding:22px 0}.wordmark{font-size:18px}nav{gap:16px;font-size:11px}.hero{gap:30px;padding:40px 0;grid-template-columns:1fr 150px}h1{font-size:56px;letter-spacing:-3px}.hero-art{height:200px}.art-glyph{font-size:120px;letter-spacing:-30px;padding-right:22px}.intro{font-size:14px}.project-visual{height:190px}.tipoff-title{font-size:38px;padding:20px}.holiday-title{font-size:29px;padding:20px}.about{grid-template-columns:1fr;gap:8px}.about>.eyebrow{margin:0}.contact-details{flex-wrap:wrap}[data-design=terminal] .hero-art{height:190px}[data-design=terminal] .code-art{inset:20px;font-size:14px}}
+@media(max-width:480px){.hero{grid-template-columns:1fr;padding:35px 0}.hero-art{display:none}h1{font-size:57px}.projects{grid-template-columns:1fr;gap:25px}.project-visual{height:210px}.tipoff-title{font-size:44px}.holiday-title{font-size:33px}.section-heading{display:block}.section-heading>p:last-child{margin-top:5px}h2{font-size:29px}.work{padding-top:30px}.contact>a{font-size:34px}.contact-details{flex-direction:column;font-size:11px}nav{gap:13px}.wordmark{font-size:17px}[data-design=terminal] .project{grid-template-columns:90px 1fr;gap:17px}[data-design=terminal] .project-visual{height:105px}[data-design=terminal] .tipoff-title{font-size:21px;padding:8px}[data-design=terminal] .holiday-title{font-size:17px;padding:8px}[data-design=terminal] .project-number{font-size:8px}[data-design=terminal] h3{font-size:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Coordinated accent palettes for After hours. */
+body[data-design=terminal]{--highlight:#ffa89c;--surface:#263b2b;--bg:#151817;--line:#363d38}
+
+
+
+body[data-design=terminal][data-accent=coral]{--highlight:#ffa89c;--surface:#48302d}
+[data-design=terminal] .status-dot,[data-design=terminal] .primary{background:var(--highlight)}
+[data-design=terminal] .primary{color:#151817}
+[data-design=terminal] .tournament .project-visual{background:var(--surface)}
+[data-design=terminal] .tipoff-title em,[data-design=terminal] .project-arrow,[data-design=terminal] .contact>a>span{color:var(--highlight)}
+[data-design=terminal] .skills span{border-color:var(--highlight);color:var(--highlight)}
+[data-design=terminal] a:focus-visible,[data-design=terminal] button:focus-visible{outline-color:var(--highlight)}
+
+
+
+
+
+
+
+
+/* Coral refinements: softer surfaces and a quieter, more polished rhythm. */
+body[data-design=terminal][data-accent=coral]{--bg:#191716;--ink:#f1eae6;--muted:#b3a5a0;--line:#40332f;--surface:#392824}
+[data-design=terminal][data-accent=coral] header{padding-top:25px;padding-bottom:25px}
+[data-design=terminal][data-accent=coral] .wordmark{letter-spacing:-.8px}
+[data-design=terminal][data-accent=coral] nav a{transition:color .18s}
+[data-design=terminal][data-accent=coral] nav a:hover{color:var(--highlight)}
+[data-design=terminal][data-accent=coral] .hero{padding-top:58px;padding-bottom:58px}
+[data-design=terminal][data-accent=coral] .eyebrow{letter-spacing:1.8px}
+[data-design=terminal][data-accent=coral] .status-dot{box-shadow:0 0 0 4px #ffa89c12}
+[data-design=terminal][data-accent=coral] .primary{border-radius:6px;padding:12px 19px;transition:background .18s,transform .18s}
+[data-design=terminal][data-accent=coral] .primary:hover{background:#ffc2b8;transform:translateY(-2px)}
+[data-design=terminal][data-accent=coral] .hero-art{border-radius:10px;background:#ffa89c04;border-color:#ffa89c30;box-shadow:0 10px 35px #00000012}
+[data-design=terminal][data-accent=coral] .hero-art:before{content:'•••';position:absolute;top:7px;left:17px;font:17px monospace;letter-spacing:4px;color:#a17a6e}
+[data-design=terminal][data-accent=coral] .code-art{top:41px;font-size:16px;line-height:1.65}
+[data-design=terminal][data-accent=coral] .project{border-radius:8px;padding:20px 12px;margin:0 -12px;transition:background .18s}
+[data-design=terminal][data-accent=coral] .project:hover{background:#ffa89c06}
+[data-design=terminal][data-accent=coral] .project-visual{border-radius:7px;border:1px solid #ffa89c18}
+[data-design=terminal][data-accent=coral] .project-number{letter-spacing:1px;font-size:8px}
+[data-design=terminal][data-accent=coral] .project-arrow{transition:transform .18s}
+[data-design=terminal][data-accent=coral] .project:hover .project-arrow{transform:translate(2px,-2px)}
+[data-design=terminal][data-accent=coral] .skills span{border-color:#ffa89c38;background:#ffa89c07;border-radius:5px;padding:5px 12px}
+[data-design=terminal][data-accent=coral] .contact>a{font-size:36px}
+[data-design=terminal][data-accent=coral] .contact>a>span{transition:transform .18s}
+[data-design=terminal][data-accent=coral] .contact>a:hover>span{transform:translate(3px,-3px)}
+[data-design=terminal][data-accent=coral] .contact-details a:last-child{color:var(--highlight)}
+@media(max-width:700px){[data-design=terminal][data-accent=coral] .code-art{font-size:13px;top:36px}}
+@media(max-width:480px){[data-design=terminal][data-accent=coral] .hero{padding:35px 0}[data-design=terminal][data-accent=coral] .project{padding:20px 8px;margin:0 -8px}[data-design=terminal][data-accent=coral] .contact>a{font-size:32px}}
+/* Layout studies, all using the same coral palette. */
+
+
+
+
+
+body[data-variation=centered] .site{max-width:1100px}
+body[data-variation=centered] .hero{display:block;text-align:center;padding:65px 0 50px}
+body[data-variation=centered] h1{font-size:clamp(48px,6.8vw,80px)}
+body[data-variation=centered] h1 br{display:none}
+body[data-variation=centered] h1 em:before{content:' '}
+body[data-variation=centered] .intro{margin:22px auto;max-width:410px}
+body[data-variation=centered] .hero-art{display:none}
+body[data-variation=centered] .projects{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+body[data-variation=centered] .project{display:block;margin:0;padding:0;border:1px solid var(--line);overflow:hidden;background:#201c19}
+body[data-variation=centered] .project-visual{height:200px;border:0;border-radius:0}
+body[data-variation=centered] .tipoff-title{font-size:48px;padding:27px}
+body[data-variation=centered] .holiday-title{font-size:36px;padding:27px}
+body[data-variation=centered] .project-caption{padding:22px;align-items:start}
+body[data-variation=centered] .contact{margin:10px 0 25px;border:1px solid var(--line);border-radius:10px;padding:28px}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media(max-width:600px){body[data-variation=centered] .hero{padding:40px 0}body[data-variation=centered] h1{font-size:46px}body[data-variation=centered] .projects{grid-template-columns:1fr}body[data-variation=centered] .contact{padding:22px}}
+body[data-design=terminal][data-accent=coral][data-variation=centered] .projects{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+body[data-design=terminal][data-accent=coral][data-variation=centered] .project{display:block;margin:0;padding:0}
+body[data-design=terminal][data-accent=coral][data-variation=centered] .project-visual{border-radius:0;border:0}
+@media(max-width:600px){body[data-design=terminal][data-accent=coral][data-variation=centered] .projects{grid-template-columns:1fr}}

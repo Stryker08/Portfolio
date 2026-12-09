@@ -1,0 +1,26 @@
+{
+  "hosting": {
+    "site": "strykershaw-portfolio",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "package.json",
+      "package-lock.json",
+      "skills-lock.json",
+      "**/*debug*.log",
+      "README.md",
+      "y/**"
+    ]
+  },
+  "emulators": {
+    "hosting": {
+      "host": "127.0.0.1",
+      "port": 5001
+    },
+    "ui": {
+      "enabled": false
+    }
+  }
+}

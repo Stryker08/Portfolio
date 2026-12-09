@@ -1,0 +1,11 @@
+{
+  "name": "stryker-shaw-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stryker Shaw's portfolio website",
+  "scripts": {
+    "dev": "firebase emulators:start --only hosting",
+    "start": "npm run dev",
+    "deploy": "firebase deploy --only hosting"
+  }
+}
